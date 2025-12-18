@@ -1,0 +1,9 @@
+server:
+  port: 8088
+spring:
+  application:
+    name: billing-service
+eureka:
+  client:
+    service-url:
+      defaultZone: http://discovery-service:8761/eureka/
